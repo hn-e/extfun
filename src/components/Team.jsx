@@ -1,22 +1,14 @@
 import { Link } from "react-router-dom";
 import himanshuImg from "../assets/himanshu.png";
-import vaibhavImg from "../assets/vaibhav.png";
 import SEO from "./SEO";
 
-const cofounders = [
+const founders = [
   {
     slug: "himanshu",
     image: himanshuImg,
     name: "Himanshu Soni",
-    role: "Co-founder & CEO",
+    role: "Founder & CEO",
     line: "Built 3 apps with 35K+ combined users. IIT Madras. Once got a special mention for a GitHub portfolio and never let anyone forget it.",
-  },
-  {
-    slug: "vaibhav",
-    image: vaibhavImg,
-    name: "Vaibhav Mishra",
-    role: "Co-founder & COO",
-    line: "Top 0.64 percentile in CAT. Cuts data costs for fun. Yoga practitioner since the 2020 lockdown. Balances code, chakras, and cross-functional teams.",
   },
 ];
 
@@ -25,7 +17,7 @@ const Team = () => {
     <>
       <SEO
         title="Our Team — Extroverts"
-        description="Meet the co-founders behind Extroverts — Himanshu Soni and Vaibhav Mishra. Two people who believe going out should feel like an adventure."
+        description="Meet the founder behind Extroverts — Himanshu Soni. We believe going out should feel like an adventure."
         path="/team"
       />
       <div className="min-h-screen bg-black text-white">
@@ -46,13 +38,13 @@ const Team = () => {
             </span>
           </h1>
           <p className="mt-6 max-w-2xl font-robert-regular text-lg leading-relaxed text-white/50">
-            Two people who believe going out should feel like an adventure, not a logistics meeting. We built this because the group chat failed us.
+            We believe going out should feel like an adventure, not a logistics meeting. We built this because the group chat failed us.
           </p>
         </div>
       </div>
 
       <div className="flex flex-col">
-        {cofounders.map((person, index) => (
+        {founders.map((person, index) => (
           <Link
             key={person.slug}
             to={`/resume/${person.slug}`}

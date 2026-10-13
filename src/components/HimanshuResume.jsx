@@ -22,7 +22,7 @@ const HimanshuResume = () => {
     <>
       <SEO
         title="Himanshu Soni — Extroverts"
-        description="Himanshu Soni, Co-founder & CEO of Extroverts. IIT Madras. Software Engineer. Built 3 apps with 35K+ combined users."
+        description="Himanshu Soni, Founder & CEO of Extroverts. IIT Madras. Software Engineer. Built 3 apps with 35K+ combined users."
         path="/resume/himanshu"
       />
       <div className="min-h-screen bg-black text-white">

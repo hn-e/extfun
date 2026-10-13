@@ -14,7 +14,6 @@ import ManageData from './components/ManageData.jsx'
 import Support from './components/Support.jsx'
 import Team from './components/Team.jsx'
 import HimanshuResume from './components/HimanshuResume.jsx'
-import VaibhavResume from './components/VaibhavResume.jsx'
 import VibeTest from './components/VibeTest.jsx'
 import IntrovertExtrovertTest from './components/IntrovertExtrovertTest.jsx'
 import { PartyProvider } from './context/PartyContext'
@@ -31,7 +30,6 @@ const componentMap = {
   '/support':         Support,
   '/team':            Team,
   '/resume/himanshu': HimanshuResume,
-  '/resume/vaibhav':  VaibhavResume,
 }
 
 createRoot(document.getElementById('root')).render(
